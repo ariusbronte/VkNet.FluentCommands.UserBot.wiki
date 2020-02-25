@@ -39,7 +39,7 @@ commands.OnText("^ping$", async (api, message, token) =>
 {
     await api.Messages.SendAsync(new MessagesSendParams
     {
-        PeerId = message.Message.PeerId.Value,
+        PeerId = message.PeerId.Value,
         Message = "pong",
         RandomId = random.Next(int.MinValue, int.MaxValue)
     });
